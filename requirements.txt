@@ -1,0 +1,9 @@
+streamlit>=1.36
+pandas>=2.2
+numpy>=1.26
+plotly>=5.22
+scikit-learn>=1.5
+openpyxl>=3.1
+
+# Opcional — apenas necessário se você habilitar o modo LLM no Assistente de IA
+# openai>=1.30
